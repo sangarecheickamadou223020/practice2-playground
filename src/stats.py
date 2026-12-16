@@ -2,6 +2,7 @@
 
 
 def mean(values):
+<<<<<<< HEAD
     return sum(values) / len(values)
 
 
@@ -12,3 +13,7 @@ def variance(values):
 
 def stdev(values):
     return variance(values) ** 0.5
+=======
+    # ÎØÈÁÊÀ: äåëèì íà len() - 1 âìåñòî len()
+    return sum(values) / (len(values) - 1)
+>>>>>>> task-06-bad
